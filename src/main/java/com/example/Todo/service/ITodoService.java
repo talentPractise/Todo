@@ -8,4 +8,5 @@ public interface ITodoService {
 
     public List<TodoEntity> getAllTodo();
 
+    public TodoEntity getTodoById(int id);
 }
